@@ -1,4 +1,5 @@
 venv/
+ml_zoomcamp/serverless/.venv/
 ml_zoomcamp/deployment/.venv/
 notebook.ipynb
 # all -pycache files
